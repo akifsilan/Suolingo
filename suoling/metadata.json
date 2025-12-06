@@ -1,0 +1,8 @@
+{
+  "name": "SOULINGO",
+  "description": "A supercharged, multimodal language learning platform powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
